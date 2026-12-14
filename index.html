@@ -1,197 +1,185 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br" class="sem-js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <meta name="description" content="Nelu's Som Automotivo em Colombo/PR: instalação e projetos de som automotivo com as melhores marcas do mercado.">
+    <meta name="theme-color" content="#000000">
+    <title>Nelu's Som Automotivo | Colombo - PR</title>
     <link rel="stylesheet" href="styles/style.css">
-    <title>Nelus Som Automotivo</title>
+    <script>document.documentElement.classList.replace('sem-js', 'com-js');</script>
 </head>
 <body>
-    <h1 id="print" style="display: block;">Não é permitido imprimir este site</h1>
-    <header>
-        <div id="logomenu">
-            <img id="logo_menu" class="logo-container" src="images/logo_menu.png" alt="logoNelusSom" >
-            <span id="close" class="material-symbols-outlined" onclick="clickMenu()">close</span>
-            <span id="burger" class="material-symbols-outlined" onclick="clickMenu()">menu</span>
-        </div>
-        <menu id="menu">
+    <p class="print">Não é permitido imprimir este site.</p>
+
+    <header class="topo">
+        <a href="#inicio" class="topo-logo" aria-label="Nelu's Som Automotivo - início">
+            <img src="images/logo_menu.png" alt="Nelu's Som Automotivo" width="800" height="350">
+        </a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="menu" class="menu" aria-label="Navegação principal">
             <ul>
-                <li><a href="#print">INICIO</a></li>
+                <li><a href="#inicio">INÍCIO</a></li>
                 <li><a href="#quemSomos">QUEM SOMOS</a></li>
                 <li><a href="#missao">NOSSA MISSAO</a></li>
                 <li><a href="#projetos">NOSSOS PROJETOS</a></li>
                 <li><a href="#encontrar">ONDE NOS ENCONTRAR</a></li>
                 <li><a href="#parceiros">PARCEIROS</a></li>
             </ul>
-        </menu>
+        </nav>
     </header>
-    <section id="inicio" class="hidden">
-        <div class="carousel">
-            <span class="material-symbols-outlined arrow prev" onclick="moveSlide(-1)">arrow_back_ios</span>    
-            <div class="carousel-inner">
-                <img src="images/loja1.jpg" alt="loja1" class="slide active">
-                <img src="images/loja2.jpg" alt="loja2" class="slide">
-                <img src="images/LOJA3.jpg" alt="LOJA3" class="slide">
-                <img src="images/loja4.jpg" alt="loja4" class="slide">
-                <img src="images/loja5.jpg" alt="loja5" class="slide">
-                <img src="images/loja6.jpg" alt="loja6" class="slide">
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="carousel" aria-roledescription="carrossel" aria-label="Fotos de projetos da loja">
+                <img src="images/loja1.jpg" alt="Painel de amplificadores com iluminação roxa" class="slide active">
+                <img src="images/loja2.jpg" alt="Caixa de som com alto-falantes no porta-malas" class="slide" loading="lazy">
+                <img src="images/LOJA3.jpg" alt="Painel vermelho com módulos e processadores" class="slide" loading="lazy">
+                <img src="images/loja4.jpg" alt="Carro vermelho rebaixado em frente à loja" class="slide" loading="lazy">
+                <img src="images/loja5.jpg" alt="Carro branco rebaixado na loja" class="slide" loading="lazy">
+                <img src="images/loja6.jpg" alt="Projeto de som com iluminação vermelha" class="slide" loading="lazy">
+                <button type="button" class="arrow prev" aria-label="Foto anterior" onclick="moveSlide(-1)">&#10094;</button>
+                <button type="button" class="arrow next" aria-label="Próxima foto" onclick="moveSlide(1)">&#10095;</button>
             </div>
-            <span class="material-symbols-outlined arrow next" onclick="moveSlide(1)">arrow_forward_ios</span>
-        </div>
-        <p>"Voce escolhe a música, nós fazemos tocar."</p>
-    </section>
-    <section id="quemSomos" class="hidden">
-        <h3>Quem Somos?</h3>
-        <p>Nelu's Som Automotivo, fundada em 2022 na cidade de Colombo/PR, nasceu com a missão de oferecer soluções em som automotivo de alta qualidade e atendimento personalizado. Desde o início, trabalhamos com paixão para transformar carros em verdadeiras experiências sonoras. Nossa equipe é formada por profissionais qualificados, comprometidos em atender às necessidades específicas de cada cliente e superar expectativas.
-        Acreditamos que um bom sistema de som automotivo vai além da instalação, proporcionando momentos únicos para quem está ao volante. Buscamos sempre as melhores marcas, tecnologias inovadoras e um serviço de excelência para garantir a sua satisfação. Venha nos visitar e descubra como podemos transformar seu veículo. Nossa dedicação é voltada para criar soluções que unem qualidade, inovação e estilo para o seu carro.
-            </p>
-    </section>
-    <section id="missao" class="hidden">
-        <h3>Qual a nossa missão?</h3>
-        <p>"Proporcionar excelência em som automotivo."</p>
-    </section>
-    <section id="projetos" class="hidden">
-        <h3>Dê uma olhada em nossos projetos!</h3>
-        <iframe class="videoMobile" width="auto" height="auto" src="https://www.youtube.com/embed/FsGfwDKlURw?si=PCqBJChIo84iIYnA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <iframe class="videoMobile" width="auto" height="auto" src="https://www.youtube.com/embed/8HWgdodI_AU?si=pZaPQZn8KoS-x4Ev" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <iframe class="videoMobile" width="auto" height="auto" src="https://www.youtube.com/embed/bTWu-LijOsY?si=s_wcXLIM3R7CPNTf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <iframe class="videoMobile" width="auto" height="auto" src="https://www.youtube.com/embed/1BUMrzJttHs?si=1WsAIG4jN1fhTcr6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <iframe class="videoMobile" width="auto" height="auto" src="https://www.youtube.com/embed/FX4qDPs3VDs?si=8s5invUE-jWwZffA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <!-- AQUI SÃO OS VÍDEOS PARA A VERSÃO PC-->
-        <iframe class="videoPC" width="560" height="315" src="https://www.youtube.com/embed/FsGfwDKlURw?si=ICkf0_9Feb6fCB_l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <iframe class="videoPC" width="560" height="315" src="https://www.youtube.com/embed/8HWgdodI_AU?si=3rKGbETGDZmIldAH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <iframe class="videoPC" width="560" height="315" src="https://www.youtube.com/embed/bTWu-LijOsY?si=x4ggYAorUp8UjQSY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
-        <iframe class="videoPC" width="560" height="315" src="https://www.youtube.com/embed/1BUMrzJttHs?si=Dge6NMt1lxHUJSlO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <iframe class="videoPC" width="560" height="315" src="https://www.youtube.com/embed/FX4qDPs3VDs?si=AnjQwAf2Ba_FaLut" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="hero-texto">
+                <img id="logoHero" class="hero-logo" src="images/logo_menu.png" alt="" width="800" height="350">
+                <p class="slogan">"Voce escolhe a música, nós fazemos tocar."</p>
+            </div>
+        </section>
 
-    </section>
-    <section id="encontrar" class="hidden">
-        <h3>Onde nos encontrar?</h3>
-        <p>Estamos na Rua Ludovico Kachel, 496, Campo Pequeno, Colombo - PR</p>
-        <iframe id="mapa_mobile" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3605.4871538906164!2d-49.20488882357526!3d-25.354984729929743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce9d3d709b097%3A0xd00f941450ac12d3!2sNelu&#39;s%20Som%20Automotivo!5e0!3m2!1spt-BR!2sbr!4v1729560106479!5m2!1spt-BR!2sbr" width="auto" height="auto" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <section id="quemSomos" class="secao revelar">
+            <h2>Quem somos?</h2>
+            <p>Nelu's Som Automotivo, fundada em 2022 na cidade de Colombo/PR, nasceu com a missão de oferecer soluções em som automotivo de alta qualidade e atendimento personalizado. Desde o início, trabalhamos com paixão para transformar carros em verdadeiras experiências sonoras. Nossa equipe é formada por profissionais qualificados, comprometidos em atender às necessidades específicas de cada cliente e superar expectativas.</p>
+            <p>Acreditamos que um bom sistema de som automotivo vai além da instalação, proporcionando momentos únicos para quem está ao volante. Buscamos sempre as melhores marcas, tecnologias inovadoras e um serviço de excelência para garantir a sua satisfação. Venha nos visitar e descubra como podemos transformar seu veículo. Nossa dedicação é voltada para criar soluções que unem qualidade, inovação e estilo para o seu carro.</p>
+        </section>
 
-        <iframe id="mapaPC" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14420.586583300885!2d-49.20134358261718!3d-25.3664012387502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce9d3d709b097%3A0xd00f941450ac12d3!2sNelu&#39;s%20Som%20Automotivo!5e0!3m2!1spt-BR!2sbr!4v1730254409027!5m2!1spt-BR!2sbr" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <section id="missao" class="secao revelar">
+            <h2>Qual a nossa missão?</h2>
+            <p class="destaque">"Proporcionar excelência em som automotivo."</p>
+        </section>
 
-        <p>Ou em nossas redes sociais!</p>
-        <div id="social">
-            <a href="https://instagram.com/nelussomautomotivo/" target="_blank"><img src="images/logo-instagram.jpg" alt="LogoInstagram"></a>
-            <a href="https://www.facebook.com/nelussomautomotivo?mibextid=ZbWKwL" target="_blank"><img src="images/logo-facebook.jpg" alt="LogoFacebook"></a>
-            <a href="https://wa.me/5541992285718?text=" target="_blank"><img src="images/whats_icon.png" alt="LogoWhats"></a>
-            <a href="https://www.youtube.com/@NelusSomAutomotivo" target="_blank"><img src="images/logo-youtube.jpg" alt="LogoYoutube"></a>
-        </div>
-        <h3>Conheça um pouco de nossa loja:</h3>
-        <iframe class="videoMobile" width="auto" height="auto" src="https://www.youtube.com/embed/P0baeuRKdcc?si=tQLYDRCX-wJXopuQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <!--VIDEO VERSÃO PC-->
-        <iframe class="videoPC" width="560" height="315" src="https://www.youtube.com/embed/P0baeuRKdcc?si=vF1aAEheWFPA0nFp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <section id="projetos" class="secao revelar">
+            <h2>Dê uma olhada em nossos projetos!</h2>
+            <div class="videos">
+                <iframe src="https://www.youtube.com/embed/FsGfwDKlURw" title="Projeto Nelu's Som Automotivo 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/8HWgdodI_AU" title="Projeto Nelu's Som Automotivo 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/bTWu-LijOsY" title="Projeto Nelu's Som Automotivo 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/1BUMrzJttHs" title="Projeto Nelu's Som Automotivo 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/FX4qDPs3VDs" title="Projeto Nelu's Som Automotivo 5" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
 
-    </section>
-    <section id="parceiros" class="hidden">
-        <h3>Trabalhamos com as melhores marcas do mercado!</h3>
-        <div id="marcasPrincipais">
-            <img src="images/parceiros/logo_taramps.png" alt="Taramps Logo">
-            <img src="images/parceiros/master_logo.png" alt="masterLogo">
-            <img src="images/parceiros/pionner.png" alt="Pionner logo">
-            <img src="images/parceiros/technoise.png" alt="Technoise Logo">
-            <img src="images/parceiros/hinor_logo.png" alt="Hinor logo">
-            <img src="images/parceiros/hardpower_logo.png" alt="Hardpower logo">
-            <img src="images/parceiros/eros_logo.png" alt="Eros Logo">
-        </div>
-        <div id="marcasSecundarias">
-            <img src="images/parceiros/hbuster_2.png" alt="HBuster logo">
-            <img src="images/parceiros/fiamon_2.png" alt="Fiamon logo">
-            <img src="images/parceiros/hurricane_2.png" alt="hurricane logo">
-            <img src="images/parceiros/jbl_2.png" alt="JBL logo">
-            <img src="images/parceiros/jfa_2.png" alt="JFA logo">
-            <img src="images/parceiros/soundigital_2.png" alt="Soundigital logo">
-        </div>
-        <div id="marcasTerciarias">
-            <img id="logoRex" src="images/parceiros/rex_3.png" alt="Rex logo">
-            <img src="images/parceiros/stetsom_3.png" alt="Stetsom Logo">
-            <img src="images/parceiros/triton_3.png" alt="Trioton Logo">
-        </div>
-    </section>
-    <footer>
-        <a href="https://www.facebook.com/thayghethy.souzadossantos.5" target="_blank">Thayghethy Souza</a><p> - 2024 - Todos os direitos reservados</p>
-      </footer>
+        <section id="encontrar" class="secao revelar">
+            <h2>Onde nos encontrar?</h2>
+            <p class="centro">Rua Ludovico Kachel, 496, Campo Pequeno, Colombo - PR</p>
+            <iframe class="mapa" title="Mapa da Nelu's Som Automotivo" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14420.586583300885!2d-49.20134358261718!3d-25.3664012387502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce9d3d709b097%3A0xd00f941450ac12d3!2sNelu&#39;s%20Som%20Automotivo!5e0!3m2!1spt-BR!2sbr!4v1730254409027!5m2!1spt-BR!2sbr" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+
+            <p class="centro">Ou em nossas redes sociais!</p>
+            <div class="social">
+                <a href="https://instagram.com/nelussomautomotivo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="images/logo-instagram.jpg" alt="" width="64" height="64"></a>
+                <a href="https://www.facebook.com/nelussomautomotivo" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="images/logo-facebook.jpg" alt="" width="64" height="64"></a>
+                <a href="https://wa.me/5541992285718" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="images/whats_icon.png" alt="" width="64" height="64"></a>
+                <a href="https://www.youtube.com/@NelusSomAutomotivo" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><img src="images/logo-youtube.jpg" alt="" width="64" height="64"></a>
+            </div>
+
+            <h2>Conheça um pouco da nossa loja</h2>
+            <div class="videos videos-unico">
+                <iframe src="https://www.youtube.com/embed/P0baeuRKdcc" title="Conheça a loja Nelu's Som Automotivo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="parceiros" class="secao revelar">
+            <h2>Trabalhamos com as melhores marcas do mercado!</h2>
+            <ul class="marcas">
+                <li class="marca-clara"><img src="images/parceiros/logo_taramps.png" alt="Taramps" loading="lazy"></li>
+                <li><img src="images/parceiros/master_logo.png" alt="Master Loudspeakers" loading="lazy"></li>
+                <li><img src="images/parceiros/pionner.png" alt="Pioneer" loading="lazy"></li>
+                <li><img src="images/parceiros/technoise.png" alt="Technoise" loading="lazy"></li>
+                <li><img src="images/parceiros/hinor_logo.png" alt="Hinor" loading="lazy"></li>
+                <li><img src="images/parceiros/hardpower_logo.png" alt="Hard Power" loading="lazy"></li>
+                <li><img src="images/parceiros/eros_logo.png" alt="Eros" loading="lazy"></li>
+                <li><img src="images/parceiros/hbuster_2.png" alt="H-Buster" loading="lazy"></li>
+                <li><img src="images/parceiros/fiamon_2.png" alt="Fiamon" loading="lazy"></li>
+                <li><img src="images/parceiros/hurricane_2.png" alt="Hurricane" loading="lazy"></li>
+                <li><img src="images/parceiros/jbl_2.png" alt="JBL" loading="lazy"></li>
+                <li><img src="images/parceiros/jfa_2.png" alt="JFA" loading="lazy"></li>
+                <li><img src="images/parceiros/soundigital_2.png" alt="SounDigital" loading="lazy"></li>
+                <li><img src="images/parceiros/rex_3.png" alt="Rex Magnum" loading="lazy"></li>
+                <li><img src="images/parceiros/stetsom_3.png" alt="Stetsom" loading="lazy"></li>
+                <li><img src="images/parceiros/triton_3.png" alt="Triton" loading="lazy"></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© 2024 Nelu's Som Automotivo - Desenvolvido por
+            <a href="https://www.facebook.com/thayghethy.souzadossantos.5" target="_blank" rel="noopener noreferrer">Thayghethy Souza</a>
+        </p>
+    </footer>
+
     <script>
-        // Função para alternar o menu
-        function clickMenu() {
-            var menu = document.getElementById('menu');
-            var burgerIcon = document.getElementById('burger');
-            var closeIcon = document.getElementById('close');
-    
-            menu.classList.toggle('open');
-    
-            if (menu.classList.contains('open')) {
-                burgerIcon.style.display = 'none';
-                closeIcon.style.display = 'block';
-            } else {
-                burgerIcon.style.display = 'block';
-                closeIcon.style.display = 'none';
-            }
+        // MENU
+        const menu = document.getElementById('menu');
+        const menuBtn = document.getElementById('menuBtn');
+
+        function alternarMenu(abrir) {
+            const aberto = abrir ?? !menu.classList.contains('open');
+            menu.classList.toggle('open', aberto);
+            menuBtn.classList.toggle('aberto', aberto);
+            menuBtn.setAttribute('aria-expanded', aberto);
+            menuBtn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
         }
 
-        // Observer para animar as sections
+        menuBtn.addEventListener('click', () => alternarMenu());
+        menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => alternarMenu(false)));
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') alternarMenu(false); });
+
+        // ANIMAÇÃO DAS SEÇÕES
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
+                    entry.target.classList.add('visivel');
                     observer.unobserve(entry.target);
                 }
             });
         }, { threshold: 0.1 });
+        document.querySelectorAll('.revelar').forEach(secao => observer.observe(secao));
 
-        // Observa cada section
-        document.querySelectorAll('section').forEach(section => {
-            observer.observe(section);
-        });
-
-
-
-        //carrossel
-        let currentSlide = 0;
+        // CARROSSEL
+        let slideAtual = 0;
         const slides = document.querySelectorAll('.slide');
-        const totalSlides = slides.length;
 
-        function moveSlide(direction) {
-            
-            slides[currentSlide].classList.remove('active');
-
-            
-            currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
-
-            
-            slides[currentSlide].classList.add('active');
+        function moveSlide(direcao) {
+            slides[slideAtual].classList.remove('active');
+            slideAtual = (slideAtual + direcao + slides.length) % slides.length;
+            slides[slideAtual].classList.add('active');
+            reiniciarAuto();
         }
 
-        function autoSlide() {
-            moveSlide(1);
+        let auto;
+        function reiniciarAuto() {
+            clearInterval(auto);
+            auto = setInterval(() => moveSlide(1), 4000);
         }
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) reiniciarAuto();
 
-        
-        setInterval(autoSlide, 2500);
-        
-        //animação logo
-        const logoContainer = document.querySelector('#logomenu');
-        const logo = document.querySelector('#logo_menu');
+        // EFEITO 3D NO LOGO (apenas com mouse)
+        const heroTexto = document.querySelector('.hero-texto');
+        const logo = document.getElementById('logoHero');
 
-        logoContainer.addEventListener('mousemove', (event) => {
-        const { offsetWidth: width, offsetHeight: height } = logoContainer;
-        const { offsetX: x, offsetY: y } = event;
-
-    // Calcula a rotação com base na posição do mouse
-        const rotateX = ((y / height) - 1.5) * 25; // Ajusta o valor para rotacionar no eixo X
-        const rotateY = ((x / width) - 0.5) * -25; // Ajusta o valor para rotacionar no eixo Y
-
-        logo.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-    });
-
-    logoContainer.addEventListener('mouseleave', () => {
-        // Reseta a rotação quando o mouse sai do logo
-        logo.style.transform = 'rotateX(0deg) rotateY(0deg)';
-    });
-
+        if (matchMedia('(hover: hover)').matches) {
+            heroTexto.addEventListener('mousemove', (event) => {
+                const r = heroTexto.getBoundingClientRect();
+                const x = (event.clientX - r.left) / r.width - 0.5;
+                const y = (event.clientY - r.top) / r.height - 0.5;
+                logo.style.transform = `rotateX(${y * -20}deg) rotateY(${x * 20}deg)`;
+            });
+            heroTexto.addEventListener('mouseleave', () => {
+                logo.style.transform = 'rotateX(0deg) rotateY(0deg)';
+            });
+        }
     </script>
 </body>
 </html>
